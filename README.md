@@ -60,3 +60,7 @@ journalctl --user -u mc-discord-bot -f
 ```
 
 A unit lê as variáveis de `~/minecraft/.env` via `EnvironmentFile`.
+
+## Licença
+
+[MIT](LICENSE)
