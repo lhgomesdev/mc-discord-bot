@@ -1,0 +1,12 @@
+[Unit]
+Description=Bot do Discord para ligar/desligar o servidor de Minecraft
+After=network-online.target
+
+[Service]
+EnvironmentFile=%h/minecraft/.env
+ExecStart=%h/minecraft/bot/venv/bin/python %h/minecraft/bot/bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target
