@@ -6,3 +6,5 @@ prompt.md
 CLAUDE.md
 .claude/
 claude/
+.venv/
+.pytest_cache/
